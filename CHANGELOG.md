@@ -1,4 +1,19 @@
-## 1.0.1 (2026-06-28)
+## [1.0.2](https://github.com/cperfect/urnfield-ts/compare/v1.0.1...v1.0.2) (2026-12-09)
+
+### Bug Fixes
+
+* **deps:** hold typescript at 6.x for typescript-eslint compatibility ([a97fcdb](https://github.com/cperfect/urnfield-ts/commit/a97fcdb181158866f9894d866f9f591f3474cc7a))
+
+### Dependencies
+
+* **deps-dev:** bump brace-expansion to 5.1.4 and handlebars to 4.7.10 ([22da9be](https://github.com/cperfect/urnfield-ts/commit/22da9bef3975f9402fcd2a11a5010c71d3e017be))
+* **deps-dev:** bump cross-spawn from 7.0.6 to 7.1.2 ([45cf190](https://github.com/cperfect/urnfield-ts/commit/45cf190c4801b4f6f7b26e0afa4f091d7eaa5cb8))
+* **deps-dev:** bump the npm group across 1 directory with 8 updates ([7903b43](https://github.com/cperfect/urnfield-ts/commit/7903b434eda3eda7de8d77481eec6da3636a1754))
+* **deps:** bump actions/setup-node ([f756f55](https://github.com/cperfect/urnfield-ts/commit/f756f5534926a295736420a420089a86b64ba6f6))
+* **deps:** bump js-yaml from 5.4.3 to 5.5.1 ([45cd24c](https://github.com/cperfect/urnfield-ts/commit/45cd24c57465fa71ce60ceb655db8e6423d0de78))
+* **deps:** bump the github-actions group across 1 directory with 2 updates ([e14c425](https://github.com/cperfect/urnfield-ts/commit/e14c425219c2ad9b3fb72f1ddf18b72382f14b70))
+
+## [1.0.1](https://github.com/cperfect/urnfield-ts/compare/60dd6b0eefd60b187983acb5d54427ccd25230ec...v1.0.1) (2026-06-28)
 
 ### Features
 
@@ -22,3 +37,8 @@
 * return a fresh validate success result, not a shared object ([4fe8e87](https://github.com/cperfect/urnfield-ts/commit/4fe8e874bb654818db6fc442a22fa4f071152bf8))
 * treat ^ as literal inside glob character classes ([5f695d7](https://github.com/cperfect/urnfield-ts/commit/5f695d7b7d0d31cb2c375a6175dafb6fb636c213))
 * validate the full payload in format() before rendering ([5223759](https://github.com/cperfect/urnfield-ts/commit/52237591ccaed9344dfb26c803d79d16caed9ec5))
+
+### Dependencies
+
+* **deps:** bump actions/checkout from 4.3.1 to 7.0.0 ([0bf67e5](https://github.com/cperfect/urnfield-ts/commit/0bf67e549e4e6d6797419fd20f53647e8071e568))
+* **deps:** bump actions/setup-node from 4.4.0 to 6.4.0 ([ffb502e](https://github.com/cperfect/urnfield-ts/commit/ffb502e188436a5ca3494418d1c51fb66dd2b5bb))
