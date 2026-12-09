@@ -1,6 +1,6 @@
 {
   "name": "@cperfect/urnfield",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "A Typescript implementation of urnfield",
   "type": "module",
   "main": "dist/index.js",
@@ -16,14 +16,14 @@
     "@types/chai": "^5.2.3",
     "@types/js-yaml": "^4.0.9",
     "@types/mocha": "^10.0.10",
-    "@types/node": "^25.6.0",
+    "@types/node": "^26.6.4",
     "chai": "^6.2.2",
     "conventional-changelog-cli": "^5.0.0",
     "eslint": "^10.2.0",
     "js-yaml": "^5.2.0",
-    "mocha": "^11.7.5",
+    "mocha": "^12.0.3",
     "tsx": "^4.19.3",
-    "typescript": "^6.0.2",
+    "typescript": "^6.0.3",
     "typescript-eslint": "^8.58.1"
   },
   "scripts": {
@@ -34,7 +34,7 @@
     "prepare": "npm run build",
     "prepublishOnly": "npm run tests && npm run lint",
     "preversion": "npm run lint",
-    "changelog": "conventional-changelog -p conventionalcommits -i CHANGELOG.md -s -r 0",
+    "changelog": "conventional-changelog -n changelog.config.js -i CHANGELOG.md -s -r 0",
     "release-notes": "node scripts/extract-changelog.mjs",
     "version": "npm run changelog && git add CHANGELOG.md"
   },
