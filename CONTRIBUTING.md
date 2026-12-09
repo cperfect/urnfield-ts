@@ -50,6 +50,10 @@ sections are delimited by **release tags**, so per-version sections only appear 
 (commits since the last tag form the current, still-unreleased section). It needs full history and tags, so
 run `git fetch --tags` first if your clone is shallow (the workflows check out with `fetch-depth: 0`).
 
+The generator is configured in `changelog.config.js`: it lists Dependabot bumps (`chore(deps)`,
+`chore(deps-dev)`, `ci(deps)`) under a **Dependencies** section while other `chore`/`ci` commits stay hidden,
+and it reads merge commits so release tags (which sit on PR merge commits) still delimit version sections.
+
 ## Testing
 
 Please update the tests to reflect your code changes. Pull requests will not be accepted if they are failing on GitHub actions.
